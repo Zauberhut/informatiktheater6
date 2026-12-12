@@ -1,7 +1,7 @@
 /**
  * NeoPixel strips and the colors for them.
  */
-//% weight=108 color=#3a4cf7 icon="\uf141" block="strip"
+//% weight=108 color=#3a4cf7 icon="\uf141" block="Stripe"
 //% groups='["Setup","Control","Features","Colors"]'
 namespace informatiktheaterStrip {
 
