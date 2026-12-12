@@ -1,0 +1,16 @@
+{
+    "{id:group}Battery": "Batterie",
+    "{id:group}Colors": "Farben",
+    "{id:group}Control": "Steuerung",
+    "{id:group}Features": "Funktionen",
+    "{id:group}Motors": "Motoren",
+    "{id:group}Push-button": "Taster",
+    "{id:group}Rotary encoder": "Drehknopf",
+    "{id:group}Servos": "Servomotoren",
+    "{id:group}Setup": "Einrichtung",
+    "{id:group}Ultrasonic": "Ultraschall",
+    "{id:category}Informatiktheater": "Informatiktheater",
+    "{id:category}Sensors": "Sensoren",
+    "{id:category}NeoPixel strip": "NeoPixel Stripe",
+    "{id:category}Matrix": "Matrix"
+}
