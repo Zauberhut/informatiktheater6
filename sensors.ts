@@ -1,7 +1,7 @@
 /**
  * Sensors and inputs of the board: ultrasonic sensor, push-buttons and rotary encoder.
  */
-//% weight=109 color=#3a4cf7 icon="\uf06e" block="Sensors"
+//% weight=109 color=#3a4cf7 icon="\uf06e" block="Sensoren"
 //% groups='["Ultrasonic","Rotary encoder","Push-button"]'
 namespace informatiktheaterSensors {
 
